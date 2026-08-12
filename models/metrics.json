@@ -1,0 +1,7 @@
+{
+  "accuracy": 0.8417,
+  "roc_auc": 0.9061,
+  "report": "              precision    recall  f1-score   support\n\n    negative      0.850     0.830     0.840       300\n    positive      0.834     0.853     0.843       300\n\n    accuracy                          0.842       600\n   macro avg      0.842     0.842     0.842       600\nweighted avg      0.842     0.842     0.842       600\n",
+  "n_train": 2400,
+  "n_test": 600
+}
